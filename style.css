@@ -1,0 +1,328 @@
+/* Couleurs réutilisables */
+:root {
+  --vert: #1e8e4f;
+  --jaune: #f5c400;
+  --rouge: #d3232b;
+  --fond: #f4f7f5;
+  --texte: #14262b;
+}
+
+/* Réglages généraux */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--fond);
+  color: var(--texte);
+  line-height: 1.6;
+}
+
+/* En-tête */
+header {
+  background-color: var(--vert);
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 0.5rem;
+}
+
+/* Menu de navigation */
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 0.75rem;
+  padding-bottom: 0.2rem;
+  border-bottom: 3px solid var(--jaune);
+}
+
+nav a:hover {
+  color: var(--jaune);
+}
+
+/* Contenu principal */
+main {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Pied de page */
+footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  color: #5d6e72;
+  font-size: 0.9rem;
+}
+
+/* Titre de la section */
+main h2 {
+  color: var(--vert);
+  border-left: 6px solid var(--jaune);
+  padding-left: 0.75rem;
+}
+
+/* Formulaire */
+form {
+  background-color: white;
+  padding: 1.5rem;
+  border: 1px solid #d3dcd9;
+  border-radius: 8px;
+}
+
+.champ {
+  margin-bottom: 1.2rem;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+select,
+input,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #9fb0ac;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+  outline: 3px solid var(--jaune);
+  border-color: var(--vert);
+}
+
+/* Bouton */
+button {
+  background-color: var(--vert);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #17733f;
+}
+
+/* Filtre */
+.filtres {
+  margin-bottom: 1.5rem;
+}
+
+/* Liste */
+#liste {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.signalement {
+  background-color: white;
+  border: 1px solid #d3dcd9;
+  border-left: 8px solid var(--jaune);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.entete {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.entete h3 {
+  margin: 0;
+}
+
+.infos {
+  color: #5d6e72;
+  font-size: 0.9rem;
+  margin: 0.3rem 0 0.6rem;
+}
+
+/* Badge de statut */
+.statut {
+  padding: 0.2rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  background-color: #fdf0b3;
+  color: #5a4600;
+}
+
+/* Couleur selon le statut */
+.en-cours {
+  border-left-color: #0f5f6b;
+}
+.en-cours .statut {
+  background-color: #cfe6ea;
+  color: #0a4650;
+}
+
+.resolu {
+  border-left-color: var(--vert);
+}
+.resolu .statut {
+  background-color: #cdebd9;
+  color: #12582f;
+}
+
+/* Ombre et effet au survol des cartes */
+.signalement {
+  box-shadow: 0 2px 6px rgba(20, 38, 43, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.signalement:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(20, 38, 43, 0.18);
+}
+
+.erreur {
+  color: var(--rouge);
+  font-size: 0.85rem;
+  margin: 0.3rem 0 0;
+  min-height: 1.2em;
+}
+
+.vide {
+  color: #5d6e72;
+  padding: 1.5rem 0;
+}
+
+.bouton-statut {
+  width: auto;
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.85rem;
+  background-color: transparent;
+  color: var(--vert);
+  border: 2px solid var(--vert);
+}
+
+.bouton-statut:hover {
+  background-color: var(--vert);
+  color: white;
+}
+
+.confirmation {
+  background-color: #cdebd9;
+  color: #12582f;
+  border-radius: 4px;
+  padding: 0.7rem 1rem;
+  font-weight: bold;
+}
+
+.nouveau {
+  outline: 3px solid var(--jaune);
+  outline-offset: 2px;
+}
+
+.compteurs {
+  color: #5d6e72;
+  font-weight: bold;
+}
+
+.bouton-effacer {
+  width: auto;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  background-color: transparent;
+  color: var(--rouge);
+  border: 2px solid var(--rouge);
+}
+
+.bouton-effacer:hover {
+  background-color: var(--rouge);
+  color: white;
+}
+
+/* Écrans de téléphone (largeur de 600px ou moins) */
+@media (max-width: 600px) {
+
+  header {
+    padding: 1.5rem 1rem;
+  }
+
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  /* Menu : les liens passent l'un sous l'autre */
+  nav a {
+    display: block;
+    margin: 0.6rem 0;
+  }
+
+  main {
+    margin: 1rem auto;
+  }
+
+  form {
+    padding: 1rem;
+  }
+
+  /* Carte : le badge passe sous le titre */
+  .entete {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.barre-langue {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #f4f6f8;
+  border-bottom: 1px solid #dde1e6;
+}
+
+#langue {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: 1px solid #b0b7c0;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #333333;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#langue:hover {
+  border-color: #2e7d32;
+}
+
+#langue:focus {
+  outline: none;
+  border-color: #2e7d32;
+  box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.2);
+}

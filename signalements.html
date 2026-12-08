@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrazzAlert – Liste des signalements</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<select id="langue">
+  <option value="fr">Français</option>
+  <option value="en">English</option>
+</select>
+
+  <header>
+    <h1>BrazzAlert</h1>
+    <p>Consultez les signalements faits dans les quartiers de Brazzaville et suivez leur statut.</p>
+    <nav>
+      <a href="index.html">Faire un signalement</a>
+      <a href="signalements.html">Voir les signalements</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Signalements</h2>
+    <p class="confirmation" id="confirmation" hidden>Votre signalement a bien été enregistré : il apparaît en haut de la liste.</p>
+    <p class="compteurs" id="compteurs"></p>
+
+    <div class="filtres">
+      <label for="filtre-statut">Filtrer par statut</label>
+      <select id="filtre-statut">
+        <option value="">Tous</option>
+        <option value="recu">Reçu</option>
+        <option value="en-cours">En cours</option>
+        <option value="resolu">Résolu</option>
+      </select>
+    </div>
+
+    <ul id="liste"></ul>
+    <button type="button" id="effacer" class="bouton-effacer">Tout effacer</button>
+  </main>
+
+  <footer>
+    <p>Projet de TP – les signalements affichés sont fictifs.</p>
+  </footer>
+  <script src="liste.js"></script>
+
+</body>
+</html>

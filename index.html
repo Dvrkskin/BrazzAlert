@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrazzAlert – Faire un signalement</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<select id="langue">
+  <option value="fr">Français</option>
+  <option value="en">English</option>
+</select>
+
+  <header>
+    <h1>BrazzAlert</h1>
+    <p>Signalez les problèmes urbains dans les quartiers de Brazzaville : routes dégradées, dépôts d'ordures, lampadaires défectueux, caniveaux bouchés.</p>
+    <nav>
+      <a href="index.html">Faire un signalement</a>
+      <a href="signalements.html">Voir les signalements</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Faire un signalement</h2>
+
+    <form id="formulaire">
+
+      <div class="champ">
+        <label for="type">Type de problème</label>
+        <select id="type" name="type" required>
+          <option value="">Choisir…</option>
+          <option value="route">Route dégradée</option>
+          <option value="ordures">Dépôt sauvage d'ordures</option>
+          <option value="lampadaire">Lampadaire défectueux</option>
+          <option value="caniveau">Caniveau bouché</option>
+        </select>
+      </div>
+
+      <div class="champ">
+        <label for="quartier">Arrondissement</label>
+        <select id="quartier" name="quartier" required>
+          <option value="">Choisir…</option>
+          <option>Makélékélé</option>
+          <option>Bacongo</option>
+          <option>Poto-Poto</option>
+          <option>Moungali</option>
+          <option>Ouenzé</option>
+          <option>Talangaï</option>
+          <option>Mfilou</option>
+          <option>Madibou</option>
+          <option>Djiri</option>
+        </select>
+      </div>
+
+      <div class="champ">
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="5" maxlength="300" required placeholder="Décrivez le problème en quelques phrases."></textarea>
+        <p class="erreur" id="erreur-description"></p>
+      </div>
+
+      <div class="champ">
+        <label for="auteur">Votre nom ou pseudo (facultatif)</label>
+        <input type="text" id="auteur" name="auteur" maxlength="40" placeholder="Ex. : Marie">
+      </div>
+
+      <button type="submit">Envoyer le signalement</button>
+
+    </form>
+  </main>
+
+  <footer>
+    <p>Projet de TP – les signalements affichés sont fictifs.</p>
+  </footer>
+    <script src="formulaire.js"></script>
+</body>
+</html>
